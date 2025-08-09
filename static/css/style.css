@@ -1,0 +1,91 @@
+/* Reset and base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.5;
+  background: #fff;
+  color: #333;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #2a7a2a; /* nice green */
+  margin-bottom: 1rem;
+}
+
+/* Container max width */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Scrollable tables on mobile */
+@media (max-width: 600px) {
+  table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  th, td {
+    white-space: nowrap;
+    padding: 8px 5px;
+  }
+
+  body {
+    margin: 10px;
+    font-size: 14px;
+  }
+
+  /* Make inputs, selects, buttons full width */
+  input[type="text"], select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 1rem;
+  }
+}
+
+/* Buttons */
+button {
+  background-color: #2a7a2a;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1f5d1f;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: gray;
+  text-align: center;
+}

@@ -1,0 +1,186 @@
+{
+  "Maize": {
+    "hybrids": ["H614", "DKC 8010", "WH 505", "PAN 67"],
+    "management": {
+      "spacing": "75 cm between rows, 25-30 cm between plants",
+      "fertilizers": {
+        "DAP": "50-60 kg per acre at planting",
+        "CAN": "50-60 kg per acre top dressing 3-4 weeks after planting"
+      },
+      "other_practices": "Timely planting, crop rotation with legumes, proper weeding"
+    },
+    "diseases": [
+      {"name": "Maize Lethal Necrosis", "type": "Viral", "control": "Use certified seeds, rotate crops, control insect vectors like thrips."},
+      {"name": "Gray Leaf Spot", "type": "Fungal", "control": "Use resistant varieties, apply fungicides, crop rotation."},
+      {"name": "Northern Corn Leaf Blight", "type": "Fungal", "control": "Plant resistant hybrids, practice crop rotation."},
+      {"name": "Common Rust", "type": "Fungal", "control": "Use resistant varieties, timely fungicide application."},
+      {"name": "Diplodia Ear Rot", "type": "Fungal", "control": "Use disease-free seed, crop rotation, and remove infected residue."},
+      {"name": "Corn Smut", "type": "Fungal", "control": "Use resistant varieties, crop rotation, remove infected plants."},
+      {"name": "Leaf Blight", "type": "Fungal", "control": "Apply fungicides, use resistant hybrids."}
+    ],
+    "pests": [
+      {"name": "Fall Armyworm", "control": "Monitor crops, use pheromone traps, biopesticides (Bt), crop rotation."},
+      {"name": "Maize Weevil", "control": "Proper storage and fumigation."},
+      {"name": "Stem Borer", "control": "Use resistant varieties, early pesticide application."},
+      {"name": "Cutworms", "control": "Maintain field sanitation, apply insecticides early."},
+      {"name": "Aphids", "control": "Encourage natural predators, insecticidal soaps."},
+      {"name": "Corn Rootworm", "control": "Crop rotation, use insecticides."},
+      {"name": "Grasshoppers", "control": "Use insecticides, maintain field sanitation."}
+    ],
+    "deficiency_symptoms": [
+      {"nutrient": "Nitrogen", "symptom": "Yellowing of older leaves", "remedy": "Apply nitrogen fertilizer"},
+      {"nutrient": "Phosphorus", "symptom": "Purple coloration of leaves", "remedy": "Use phosphorus-rich fertilizer"},
+      {"nutrient": "Potassium", "symptom": "Leaf margins turn yellow/brown", "remedy": "Apply potassium fertilizer"}
+    ]
+  },
+  "Onion": {
+    "hybrids": ["Red Creole", "Texas Super Sweet", "White Creole", "Bombay Red"],
+    "management": {
+      "spacing": "10-15 cm between plants, 30 cm between rows",
+      "fertilizers": {
+        "Nitrogen": "100 kg per hectare, split application",
+        "Phosphorus": "60 kg per hectare at planting",
+        "Potassium": "60 kg per hectare at planting"
+      },
+      "other_practices": "Use well-drained soil, rotate crops, weed regularly"
+    },
+    "diseases": [
+      {"name": "Downy Mildew", "type": "Fungal", "control": "Use resistant varieties, apply fungicides, avoid overhead irrigation."},
+      {"name": "Purple Blotch", "type": "Fungal", "control": "Remove infected plant debris, apply fungicides regularly."},
+      {"name": "Neck Rot", "type": "Fungal", "control": "Harvest at proper maturity, avoid injury during harvest, store in dry conditions."},
+      {"name": "White Rot", "type": "Fungal", "control": "Practice crop rotation, remove infected debris, apply fungicides."},
+      {"name": "Fusarium Basal Rot", "type": "Fungal", "control": "Use disease-free seeds, crop rotation, soil solarization."},
+      {"name": "Stemphylium Leaf Blight", "type": "Fungal", "control": "Apply fungicides, remove infected debris."}
+    ],
+    "pests": [
+      {"name": "Onion Thrips", "control": "Use insecticides, remove weed hosts, encourage natural predators."},
+      {"name": "Stem and Bulb Nematode", "control": "Use resistant varieties, crop rotation, soil treatment."},
+      {"name": "Onion Maggot", "control": "Use row covers, crop rotation, insecticides if needed."},
+      {"name": "Cutworms", "control": "Maintain field sanitation, apply insecticides early."},
+      {"name": "Leafminers", "control": "Remove infested leaves, use insecticides."},
+      {"name": "Armyworms", "control": "Early insecticide application, maintain field sanitation."}
+    ],
+    "deficiency_symptoms": [
+      {"nutrient": "Nitrogen", "symptom": "Yellowing of older leaves", "remedy": "Apply nitrogen fertilizer"},
+      {"nutrient": "Phosphorus", "symptom": "Poor root development", "remedy": "Apply phosphorus fertilizer"},
+      {"nutrient": "Potassium", "symptom": "Leaf scorching and tip burn", "remedy": "Apply potassium fertilizer"}
+    ]
+  },
+  "Cassava": {
+    "hybrids": ["TME 419", "Seredo", "Kiroba", "Mkombozi"],
+    "management": {
+      "spacing": "1 meter between rows and plants",
+      "fertilizers": {
+        "NPK": "Apply 100 kg per hectare during planting"
+      },
+      "other_practices": "Timely planting, weed control, crop rotation with legumes"
+    },
+    "diseases": [
+      {"name": "Cassava Mosaic Disease", "type": "Viral", "control": "Use resistant varieties, rogue infected plants, control whitefly vectors."},
+      {"name": "Cassava Bacterial Blight", "type": "Bacterial", "control": "Use clean planting materials, remove infected plants."},
+      {"name": "Cassava Brown Streak Disease", "type": "Viral", "control": "Use virus-free planting materials, rogue infected plants."},
+      {"name": "Root Rot", "type": "Fungal", "control": "Improve drainage, avoid waterlogging."},
+      {"name": "Anthracnose", "type": "Fungal", "control": "Remove infected plants, apply fungicides."}
+    ],
+    "pests": [
+      {"name": "Cassava Green Mite", "control": "Use resistant varieties, biological control."},
+      {"name": "Whiteflies", "control": "Use insecticides, encourage natural predators."},
+      {"name": "Cassava Mealybug", "control": "Use biocontrol agents, insecticides if necessary."},
+      {"name": "Termites", "control": "Apply soil insecticides, crop rotation."},
+      {"name": "Nematodes", "control": "Use nematicides, resistant varieties."}
+    ],
+    "deficiency_symptoms": [
+      {"nutrient": "Nitrogen", "symptom": "Yellowing of older leaves, poor growth", "remedy": "Apply nitrogen fertilizer"},
+      {"nutrient": "Potassium", "symptom": "Weak stems, leaf edge necrosis", "remedy": "Apply potassium fertilizer"},
+      {"nutrient": "Magnesium", "symptom": "Interveinal chlorosis", "remedy": "Apply magnesium fertilizer"}
+    ]
+  },
+  "Banana": {
+    "hybrids": ["Gros Michel", "Cavendish", "East African Highland Banana"],
+    "management": {
+      "spacing": "3 meters between plants and rows",
+      "fertilizers": {
+        "NPK": "150 kg per hectare split applications"
+      },
+      "other_practices": "Mulching, regular weeding, proper irrigation"
+    },
+    "diseases": [
+      {"name": "Panama Disease (Fusarium Wilt)", "type": "Fungal", "control": "Use resistant varieties, crop rotation, soil sanitation."},
+      {"name": "Black Sigatoka", "type": "Fungal", "control": "Apply fungicides, remove infected leaves."},
+      {"name": "Banana Bunchy Top Virus", "type": "Viral", "control": "Use virus-free planting material, control aphid vectors."},
+      {"name": "Banana Xanthomonas Wilt (BXW)", "type": "Bacterial", "control": "Rogue infected plants immediately, sanitize tools, use clean planting materials, enforce quarantine."},
+      {"name": "Moko Disease", "type": "Bacterial", "control": "Use disease-free planting material, control insect vectors, rogue infected plants."},
+      {"name": "Finger Drop", "type": "Physiological", "control": "Maintain proper nutrient levels, avoid physical damage during harvest."},
+      {"name": "Banana Streak Virus", "type": "Viral", "control": "Use clean planting material, rogue infected plants."}
+    ],
+    "pests": [
+      {"name": "Banana Weevil", "control": "Sanitation, pheromone traps, insecticides."},
+      {"name": "Nematodes", "control": "Use nematicides, crop rotation."},
+      {"name": "Thrips", "control": "Use insecticides and natural enemies."},
+      {"name": "Banana Aphids", "control": "Encourage natural predators, insecticidal soaps."},
+      {"name": "Banana Spider Mite", "control": "Use miticides, promote natural predators."},
+      {"name": "Banana Moth", "control": "Destroy infested plant material, use insecticides."}
+    ],
+    "deficiency_symptoms": [
+      {"nutrient": "Nitrogen", "symptom": "Yellowing of older leaves", "remedy": "Apply nitrogen fertilizer"},
+      {"nutrient": "Potassium", "symptom": "Leaf edge necrosis and weak pseudostem", "remedy": "Apply potassium fertilizer"},
+      {"nutrient": "Magnesium", "symptom": "Interveinal chlorosis", "remedy": "Apply magnesium fertilizer"}
+    ]
+  },
+  "Avocado": {
+    "hybrids": ["Hass", "Fuerte", "Pinkerton", "Ettinger"],
+    "management": {
+      "spacing": "6-7 meters between trees",
+      "fertilizers": {
+        "NPK": "100-150 kg per tree annually"
+      },
+      "other_practices": "Mulching, irrigation, pruning"
+    },
+    "diseases": [
+      {"name": "Phytophthora Root Rot", "type": "Fungal", "control": "Use resistant rootstocks, improve drainage, apply fungicides."},
+      {"name": "Anthracnose", "type": "Fungal", "control": "Apply fungicides, remove infected fruits and leaves."},
+      {"name": "Avocado Scab", "type": "Fungal", "control": "Prune infected branches, apply fungicides."},
+      {"name": "Sunblotch", "type": "Viral", "control": "Use disease-free planting materials, remove infected trees."},
+      {"name": "Dothiorella Canker", "type": "Fungal", "control": "Remove infected parts, avoid tree injuries, apply fungicides."}
+    ],
+    "pests": [
+      {"name": "Avocado Lace Bug", "control": "Use insecticides, encourage natural predators."},
+      {"name": "Persea Mite", "control": "Apply miticides, prune infested branches."},
+      {"name": "Avocado Thrips", "control": "Use insecticides, maintain good orchard sanitation."}
+    ],
+    "deficiency_symptoms": [
+      {"nutrient": "Nitrogen", "symptom": "Yellowing of older leaves", "remedy": "Apply nitrogen fertilizer"},
+      {"nutrient": "Potassium", "symptom": "Leaf scorching and necrosis", "remedy": "Apply potassium fertilizer"},
+      {"nutrient": "Magnesium", "symptom": "Interveinal chlorosis", "remedy": "Apply magnesium fertilizer"}
+    ]
+  },
+  "Coffee": {
+    "hybrids": ["Arabica", "Robusta"],
+    "management": {
+      "spacing": "2.5 - 3 meters between plants",
+      "fertilizers": {
+        "NPK": "150-200 kg per hectare split applications"
+      },
+      "other_practices": "Shade management, proper pruning, mulching"
+    },
+    "diseases": [
+      {"name": "Coffee Leaf Rust", "type": "Fungal", "control": "Use resistant varieties, fungicides, remove infected leaves."},
+      {"name": "Coffee Berry Disease", "type": "Fungal", "control": "Remove infected berries, apply fungicides."},
+      {"name": "Coffee Wilt Disease", "type": "Fungal", "control": "Use resistant varieties, uproot and destroy infected plants."},
+      {"name": "Root-knot Nematodes", "type": "Nematode", "control": "Use nematicides, crop rotation."},
+      {"name": "Brown Eye Spot", "type": "Fungal", "control": "Apply fungicides, good field sanitation."}
+    ],
+    "pests": [
+      {"name": "Coffee Berry Borer", "control": "Use biological control, insecticides, timely harvesting."},
+      {"name": "Coffee Mealybug", "control": "Use insecticides and encourage natural enemies."},
+      {"name": "Coffee Stem Borer", "control": "Prune infested branches, use insecticides."},
+      {"name": "Aphids", "control": "Encourage natural predators, insecticidal soaps."},
+      {"name": "Leaf Miners", "control": "Remove affected leaves, apply insecticides."}
+    ],
+    "deficiency_symptoms": [
+      {"nutrient": "Nitrogen", "symptom": "Yellowing of older leaves", "remedy": "Apply nitrogen fertilizer"},
+      {"nutrient": "Potassium", "symptom": "Leaf margin scorching", "remedy": "Apply potassium fertilizer"},
+      {"nutrient": "Magnesium", "symptom": "Interveinal chlorosis", "remedy": "Apply magnesium fertilizer"}
+    ]
+  }
+}

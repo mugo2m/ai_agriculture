@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crop Info</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Crop Information</h1>
+    <p style="font-size: 0.75rem; color: #666; margin-top: -10px; margin-bottom: 5px;">
+      Designed by Mugo +254 714272371
+    </p>
+    <p style="font-size: 0.75rem; color: #666; margin-top: 0; margin-bottom: 20px;">
+      AI is here!!
+    </p>
+
+    <form method="post">
+      <label for="crop">Select a Crop:</label>
+      <select id="crop" name="crop" required>
+        <option value="" disabled selected>--Choose a crop--</option>
+        {% for crop in crops %}
+          <option value="{{ crop }}" {% if crop == selected_crop %}selected{% endif %}>{{ crop }}</option>
+        {% endfor %}
+      </select>
+      <button type="submit">Show Info</button>
+    </form>
+
+    {% if crop_info %}
+      <div class="section">
+        <h2>{{ selected_crop }}</h2>
+
+        <h3>Hybrids:</h3>
+        <ul>
+          {% for hybrid in crop_info.hybrids %}
+            <li>{{ hybrid }}</li>
+          {% endfor %}
+        </ul>
+
+        <h3>Management:</h3>
+        <p><strong>Spacing:</strong> {{ crop_info.management.spacing }}</p>
+        <p><strong>Fertilizers:</strong></p>
+        <ul>
+          {% for fert, qty in crop_info.management.fertilizers.items() %}
+            <li>{{ fert }}: {{ qty }}</li>
+          {% endfor %}
+        </ul>
+        <p><strong>Other practices:</strong> {{ crop_info.management.other_practices }}</p>
+
+        <h3>Diseases:</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th><th>Type</th><th>Control</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for disease in crop_info.diseases %}
+            <tr>
+              <td>{{ disease.name }}</td>
+              <td>{{ disease.type }}</td>
+              <td>{{ disease.control }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+
+        <h3>Pests:</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th><th>Control</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for pest in crop_info.pests %}
+            <tr>
+              <td>{{ pest.name }}</td>
+              <td>{{ pest.control }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+
+        <h3>Deficiency Symptoms and Remedies:</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Nutrient</th><th>Symptom</th><th>Remedy</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for deficiency in crop_info.deficiency_symptoms %}
+            <tr>
+              <td>{{ deficiency.nutrient }}</td>
+              <td>{{ deficiency.symptom }}</td>
+              <td>{{ deficiency.remedy }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>
